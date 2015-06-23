@@ -23,7 +23,6 @@ Este trabalho está organizado da seguinte forma, na proxima seção tem-se os m
 Nesta seção o método utilizado no desenvolvimento deste trabalho é descrita da seguinte maneira. Em primeiro lugar, um modelo conceitual e um modelo instrucional são apresentados. Em seguida, detalhes da implantação são abordados, apresentando hardwares e softwares necessários. Esta seção apresenta ainda instruções de montagem do hardware e da implantação do sistema. E por fim, o planejamento de IoT com Nimbits é realizado.
 
 * [Projeto](Projeto)
-* [Dispositivos](Dispositivos)
 * [Instruções para montagem do hardware](InstruçõesMontagem)
 * [Instruções para implantação do sistema](ImplantaçãoSistema)
 * [Planejamento de IoT com Nimbits](Nimbits)
