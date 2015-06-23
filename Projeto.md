@@ -1,14 +1,25 @@
-# Componentes necessários
-## Hardware
+# Projeto
+##Modelo Conceitual
+##Modelo Instrucional
+##Outros Modelos
+
+##Dispositivos
+Para a realização deste projeto, diversos componentes são necessários. A seguir os recursos tanto de hardware, bem como de software são listados, suas funções específicas e justificações dentro deste trabalho são descritas. Por fim, a organização e combinação realizada com esses recursos a fim de obter componentes mais completos pode ser aplicado análogamente à diversos casos.
+
+### Hardware
 * [Arduino Uno R3](Arduino)
-* [Sensor de temperatura e umidade DHT11](DHT11)
-* [Sensor de movimento HC-SR501](HC-SR501)
-* [Transmissor/receptor wireless nRF24L01](nRF24L01)
+* [DHT11](DHT11)
+* [HC-SR501](HC-SR501)
+* [nRF24L01](nRF24L01)
+* [LDR](LDR)
 * [Raspberry Pi](RaspberryPi)
-*
-*
 
-## Software
-* [MySensors e drivers para sensores](MySensors)
-* [pimatic e plugins](pimatic)
+### Software
+* [MySensors](MySensors)
+* [Pimatic](Pimatic)
 
+###Organização
+A Figura seguinte apresenta a organização dos componentes utilizados neste trabalho.
+
+
+Como mostra a figura anterior, três nós sensores que coletam dados e os enviam ao repetidor via transmissão sem fio, o qual por sua vez somente repassa a mensagem ao gateway através também de uma comunicação sem fio. Enquanto que o gateway envia os dados recebidos do repetidor ao computador central via comunicação serial. Por fim, os dados são salvos em uma nuvem. Caso os sensores estejam suficientemente próximos ao gateway, o uso do repetidor é dispensável.
