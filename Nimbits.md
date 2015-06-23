@@ -1,0 +1,1 @@
+O Nimbits é uma plataforma para conectar sensores e software na nuvem. Uma instancia do Nimbits, chamada The Nimbits Public Cloud é gratuita e pode ser utilizada se registrando ou fazendo login com uma conta Google.
