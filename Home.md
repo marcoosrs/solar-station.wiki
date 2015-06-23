@@ -33,3 +33,6 @@ Nesta seção o método utilizado no desenvolvimento deste trabalho é descrita 
 * [Uso como objeto de aprendizagem](RelatoUso)
 
 # Conclusões
+Neste trabalho, desenvolvemos um sistema que utiliza hardwares e softwares livres e/ou de baixo custo para monitorar remotamente a produção de energia de estações solares dispersas geograficamente, relacionando a produção de energia com fatores ambientais e obstruções ocasionais nas placas solares.
+
+Este sistema contou com três nós sensores que coletam dados e os enviam ao repetidor ou diretamente ao gateway via transmissão sem fio. Enquanto que o gateway envia os dados recebidos do repetidor ao computador central via comunicação serial. Por fim, os dados são salvos na nuvem pública da plataforma Nimbits.
