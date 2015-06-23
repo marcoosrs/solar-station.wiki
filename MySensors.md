@@ -1,0 +1,1 @@
+O MySensors é um conjunto de bibliotecas, e exemplos tanto de hardware quanto de software para a criação da Internet das Coisas utilizando Arduino e transmissores de radio, com o intuito de diminuir o custo e aumentar a flexibilidade. Todas suas bibliotecas e exemplos são livres e de código aberto.
