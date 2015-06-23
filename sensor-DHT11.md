@@ -29,7 +29,7 @@ Podemos resumir as configurações físicas da seguinte maneira:
 ##Código
 O código abaixo, escrito na linguagem wiring, é utilizado para configurar o arduino como nó sensor, utilizando a biblioteca do mysensors, e fazer a leitura do sensor DHT11 (sensor de temperatura e humidade). Demais explanações são dadas logo abaixo.
 
-`#include <SPI.h>
+```#include <SPI.h>
 #include <MySensor.h>  
 #include <DHT.h>  
 
@@ -89,7 +89,7 @@ void loop()
   }
 
   gw.sleep(SLEEP_TIME); //Dorme um pouco...
-}`
+}```
 
 Na função setup, o nó é inicializado com o ID definido no MySensors e os sensores de temperatura e umidade são registrados como nós filhos do dispositivo.
 
