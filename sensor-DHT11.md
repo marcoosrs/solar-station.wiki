@@ -13,9 +13,9 @@ O esquemático a seguir ilustra a configuração física necessária.
 
 Podemos resumir as configurações físicas da seguinte maneira:
 + Para o Módulo HC-SR501:
-++ VCC (Vermelho): Arduino 5V
-++ DATA (Verde): Arduino 3
-++ GND (Preto): Arduino GND
+    + VCC (Vermelho): Arduino 5V
+    ++ DATA (Verde): Arduino 3
+    GND (Preto): Arduino GND
 +Para o Módulo NRF24L01:
 ++ VCC (Vermelho): Arduino 3.3V
 ++GND (Preto): Arduino GND
