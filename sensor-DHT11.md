@@ -16,7 +16,8 @@ Podemos resumir as configurações físicas da seguinte maneira:
     + VCC (Vermelho): Arduino 5V
     + DATA (Verde): Arduino 3
     + GND (Preto): Arduino GND
-+Para o Módulo NRF24L01:
+
++ Para o Módulo NRF24L01:
     + VCC (Vermelho): Arduino 3.3V
     + GND (Preto): Arduino GND
     + SCK (Verde): Arduino 13
