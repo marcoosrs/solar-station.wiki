@@ -3,6 +3,5 @@ Configurações específicas para cada sensor são necessárias. Desta forma, in
 * [Sensor de Temperatura e Humidade] (sensor-DHT11)
 * [Sensor de Presença] (sensor-HC-SR501)
 * [Sensor de Luminosidade] (sensor-LDR)
-* [Gateway] (Gateway)
-* [Repetidor] (Repetidor)
+* [Gateway e Repetidor] (Gateway-Repetidor)
 * [Computador Central] (Raspberry-pi)
