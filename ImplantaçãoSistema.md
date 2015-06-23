@@ -16,6 +16,9 @@ Inicialmente, o comando **sudo apt-get install build-essential nmap** deve ser e
     npm install pimatic --prefix pimatic-app --production
 
 #Configuração
+
+Toda a configuração necessária deve ser feita no arquivo config.json, o qual está em formato JSON e é constituído de basicamente quatro seções, a seção de configuração (settings), a seção de plugins, a seção de dispositivos (device) e a seção de regras (rules). A seguir, a configuração necessária para cada componente é apresentada.
+
 * [Gateway](ConfigGateway)
 * [Sensor de Umidade e Temperatura](ConfigUmidadeTemperatura)
 * [Sensor de Luminosidade](ConfigLuminosidade)
