@@ -16,3 +16,7 @@ Inicialmente, o comando **sudo apt-get install build-essential nmap** deve ser e
     npm install pimatic --prefix pimatic-app --production
 
 #Configuração
+* [Gateway](ConfigGateway)
+* [Sensor de Umidade e Temperatura](ConfigUmidadeTemperatura)
+* [Sensor de Luminosidade](ConfigLuminosidade)
+* [Sensor de Presença](ConfigPresenca)
