@@ -18,14 +18,19 @@ O objetivo deste trabalho é desenvolver um sistema para monitorar remotamente a
 
 #Organização
 Este trabalho está organizado da seguinte forma, na proxima seção tem-se os métodos utilizados para desenvolver este trabalho, contendo o modelo conceitual, modelo instrucional e outros modelos, além de descrever os hardwares e softwares necessários para implantação deste trabalho. Em seguida tem-se os resultados deste trabalho, seguido pelas conclusões.
-# Método
-(ações a serem realizadas/planejamento de IoT com Nimbits e IBM IoT Foundation)
+
+# Métodos
+Nesta seção o método utilizado no desenvolvimento deste trabalho é descrita da seguinte maneira. Em primeiro lugar, um modelo conceitual e um modelo instrucional são apresentados. Em seguida, detalhes da implantação são abordados, apresentando hardwares e softwares necessários. Esta seção apresenta ainda instruções de montagem do hardware e da implantação do sistema. E por fim, o planejamento de IoT com Nimbits é realizado.
+
+* [Projeto](Projeto)
+* [Dispositivos](Dispositivos)
+* [Instruções para montagem do hardware](InstruçõesMontagem)
+* [Instruções para implantação do sistema](ImplantaçãoSistema)
+* [Planejamento de IoT com Nimbits](Nimbits)
 
 # Resultados
-* [Projeto](Projeto)
+
 * [Codificação](Código)
-* [Instruções para montagem do hardware](InstruçõesMontagem)
-* [Instruções para implantação do sistema](Implantação)
 * [Uso como objeto de aprendizagem](RelatoUso)
 
 # Conclusões
