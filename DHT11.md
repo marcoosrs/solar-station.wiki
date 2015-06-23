@@ -1,0 +1,3 @@
+Esse sensor permite fazer leituras de temperatura entre 0º e 50º Celsius com faixa de precisão de 2 graus e umidade entre 20 e 90% com precisão de 5%. É um sensor de baixo preço e recomendado para aplicações de baixo risco, visto que suas leituras não são extremamente rápidas e precisas. Este sensor é útil para que, através dos dados de temperatura e umidade coletados possamos depois encontrar um padrão entre tais dados, que de certa forma representa o clima, e a geração de energia das placas solares em estações geometricamente dispersas. A Figura apresentada a seguir ilustra o sensor DHT11 e como o mesmo deve ser utilizado.
+
+![dht-11](https://cloud.githubusercontent.com/assets/7485187/8312809/40301dbc-19b5-11e5-8291-bbd106a86e01.png)
