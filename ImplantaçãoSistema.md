@@ -5,4 +5,13 @@ Antes de instalar o Nimbits, a versão 0.10 do Node.js deve ser instalada, utili
     cd /usr/local
     sudo tar xzvf /tmp/node-v0.10.24-linux-arm-pi.tar.gz --strip=1
 
-Em seguida, o comando /usr/bin/env node --version pode ser utilizado a fim de verificar se a instalação foi concluida com sucesso, em caso positivo a versão do Node.js é exibida.
+Em seguida, o comando **/usr/bin/env node --version** pode ser utilizado a fim de verificar se a instalação foi concluida com sucesso, em caso positivo a versão do Node.js é exibida.
+
+#Pimatic
+Inicialmente, o comando **sudo apt-get install build-essential nmap** deve ser executado, a fim de instalar algumas outras dependências do pimatic. Por fim os seguintes comandos devem ser executados para de fato instalar o pimatic.
+
+    cd /home/pi
+    mkdir pimatic-app
+    npm install pimatic --prefix pimatic-app --production
+
+[Configuração](ConfiguraçãoPimatic)
