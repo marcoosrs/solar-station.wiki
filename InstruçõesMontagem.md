@@ -4,4 +4,4 @@ Configurações específicas para cada sensor são necessárias. Desta forma, in
 * [Sensor de Presença] (sensor-HC-SR501)
 * [Sensor de Luminosidade] (sensor-LDR)
 * [Gateway e Repetidor] (Gateway-Repetidor)
-* [Computador Central] (Raspberry-pi)
+* [Computador Central] (ComputadorCentral)
