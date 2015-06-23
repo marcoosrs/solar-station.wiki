@@ -1,0 +1,3 @@
+O Arduino é uma plataforma de prototipagem eletrônica de hardware livre lançada em 2005, projetada com um microcontrolador Atmel AVR e com linguagem padrão o Wiring. O Arduino Uno, em especial utiliza o ATmega 328 como controlador, o “Uno” significa “Um” em italiano, esse nome foi dado por essa ser considerada a versão 1.0 do projeto. O Arduino foi escolhido por ser de fácil acesso e de fácil utilização. Neste trabalho, utiliza-se de Arduinos não só para os nós sensores, mas também para o gateway. Pode-se dizer que o Arduino é a peça chave para este trabalho. A Figura a seguir apresenta o arduino utlizado.
+
+![unofrente](https://cloud.githubusercontent.com/assets/7485187/8312771/17340932-19b5-11e5-88c0-0a637bfb987b.jpg)
