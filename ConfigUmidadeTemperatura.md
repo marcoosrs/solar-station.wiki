@@ -7,7 +7,7 @@ Para a configuração do sensor de umidade e temperatura, a seção de dispositi
         "nodeid": 3,
         "sensorid":
         [
-        0,
-        1
+            0,
+            1
         ]
     }
