@@ -21,17 +21,12 @@ Podemos resumir as configurações físicas da seguinte maneira:
     + CE (Laranja): Arduino 5
 
 ##Códigos
-Embora o esquemático para o gateway e para o repetidor seja o mesmo, o código é ligeiramente diferente. O gateway ligado no computador central recebe os dados vindo dos sensores e os transfere para a raspberry. O código deste é mostrado abaixo:
+Embora o esquemático para o gateway e para o repetidor seja o mesmo, o código é ligeiramente diferente. O gateway ligado no computador central recebe os dados vindo dos sensores e os transfere para a raspberry. Ambos os códigos são melhores explicados abaixo.
 
 ###Gateway
 
-(ADICIONAR CODIGO)
-
-Na funçao setup, o arduino é inicializado como gateway. Na função loop (loop principal do programa) o  gateway espera a mensagem destinada a ele e envia para interface serial. A função serialEvent é chamada toda vez ao término da função loop e caso haja dados na porta serial, populando assim a variável ‘inputString’ para ser enviada para o atuador.
+Na funçao setup (https://github.com/marcoosrs/solar-station/blob/master/sketchs/gateway.ino), o arduino é inicializado como gateway. Na função loop (loop principal do programa) o  gateway espera a mensagem destinada a ele e envia para interface serial. A função serialEvent é chamada toda vez ao término da função loop e caso haja dados na porta serial, populando assim a variável ‘inputString’ para ser enviada para o atuador.
 
 ###Repetidor
 
-(ADICIONAR CODIGO)
-
-Neste, simplesmente iniciamos o arduino no modo de repetidor e no loop principal, roteamos as mensagens em segundo plano.
-    Com estes dispositivos configurados da forma apresentada acima, podemos receber mensagens vindas dos sensores posicionados a certa distância um dos outros e manda-los para o computador central para posterior análise.
+Neste (https://github.com/marcoosrs/solar-station/blob/master/sketchs/repetidor.ino), simplesmente iniciamos o arduino no modo de repetidor e no loop principal, roteamos as mensagens em segundo plano. Com estes dispositivos configurados da forma apresentada acima, podemos receber mensagens vindas dos sensores posicionados a certa distância um dos outros e manda-los para o computador central para posterior análise.
