@@ -8,7 +8,7 @@ Os recursos físicos necessários para a criação tanto do gateway e do repetid
 
 ##Esquemático
 O esquemático a seguir ilustra a configuração física necessária. 
-(ADD IMAGEM Gateway SCHEMA)
+![gateway-repetidor_bb](https://cloud.githubusercontent.com/assets/7485187/8342521/0c3b5dc0-1aa3-11e5-9fdf-29bcdb988272.png)
 
 Podemos resumir as configurações físicas da seguinte maneira:
 + Para o Módulo NRF24L01:
@@ -20,7 +20,7 @@ Podemos resumir as configurações físicas da seguinte maneira:
     + CSN (Amarelo): Arduino 6
     + CE (Laranja): Arduino 5
 
-##Código
+##Códigos
 Embora o esquemático para o gateway e para o repetidor seja o mesmo, o código é ligeiramente diferente. O gateway ligado no computador central recebe os dados vindo dos sensores e os transfere para a raspberry. O código deste é mostrado abaixo:
 
 ###Gateway
