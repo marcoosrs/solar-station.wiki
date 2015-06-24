@@ -29,7 +29,6 @@ Nesta seção o método utilizado no desenvolvimento deste trabalho é descrita 
 
 # Resultados
 
-* [Codificação](Código)
 * [Uso como objeto de aprendizagem](RelatoUso)
 
 # Conclusões
