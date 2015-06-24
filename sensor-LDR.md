@@ -29,6 +29,7 @@ Podemos resumir as configurações físicas da seguinte maneira:
     + CE (Laranja): Arduino 5
 
 ##Código
+O código para o sensor de luminosidade (https://github.com/marcoosrs/solar-station/blob/master/sketchs/sensor_luminosidade.ino), escrito na linguagem wiring, é utilizado para configurar o arduino como nó sensor, utilizando a biblioteca do mysensors, e fazer a leitura do sensor LDR (sensor de luminosidade). Demais explanações são dadas logo abaixo.
 
 Na função setup, o nó é inicializado com o ID definido no MySensors e o sensor de luminosidade é registrado com seu ID. Na função loop (o loop principal do programa),  o valor é lido analogicamente e caso seu valor seja diferente da ultima leitura, o valor é enviado ao gateway. Por fim, o sensor dorme para preservar energia. Com isso, esse nó sensor sera disposto na unidade solar com o intuito de detectar a luminosidade na área e suas leituras são informadas ao gateway para posterior análise.
     
