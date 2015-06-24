@@ -8,8 +8,9 @@ Os recursos físicos necessários para a criação de um sensor de umidade e tem
 + 10 Conectores
 
 ##Esquemático
-O esquemático a seguir ilustra a configuração física necessária. 
-(ADD IMAGEM DHT11 SCHEMA)
+O esquemático a seguir ilustra a configuração física necessária.
+
+![sensor-dht_bb](https://cloud.githubusercontent.com/assets/7485187/8342487/ca612c0e-1aa2-11e5-808a-c335c530f571.png)
 
 Podemos resumir as configurações físicas da seguinte maneira:
 + Para o Módulo HC-SR501:
