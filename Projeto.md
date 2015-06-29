@@ -7,7 +7,7 @@
 [Outros Modelos](OutrosModelos)
 
 #Dispositivos
-Para a realização deste projeto, diversos componentes são necessários. A seguir, recursos de hardware, quanto de software são listados e suas funções específicas e justificações dentro deste trabalho são descritas. Por fim, a organização e combinação realizada com esses recursos a fim de obter componentes mais completos pode ser aplicado análogamente à diversos casos.
+Para a realização deste projeto, diversos componentes são necessários. A seguir, os recursos de hardware, quanto de software são listados e suas funções específicas e justificações dentro deste trabalho são descritas. Por fim, a organização e combinação realizada com esses recursos a fim de obter componentes mais completos podem ser aplicados análogamente à diversos casos.
 
 ##Hardware
 Os componentes de hardware utilizados neste projeto são:
@@ -22,6 +22,8 @@ Os componentes de hardware utilizados neste projeto são:
 * [MySensors](MySensors)
 * [Pimatic](Pimatic)
 * [Nimbits](Nimbits)
+
+##Custo
 
 ##Organização
 A Figura seguinte apresenta a organização dos componentes utilizados neste trabalho.
