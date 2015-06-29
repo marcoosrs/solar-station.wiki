@@ -8,11 +8,11 @@ Para a realização deste projeto, diversos componentes são necessários. A seg
 
 ### Hardware
 * [Arduino Uno R3](Arduino)
-* [DHT11](DHT11)
-* [HC-SR501](HC-SR501)
-* [nRF24L01](nRF24L01)
-* [LDR](LDR)
-* [Raspberry Pi](RaspberryPi)
+* [Sensor de Temperatura e Umidade (DHT11)](DHT11)
+* [Sensor de Presença (HC-SR501)](HC-SR501)
+* [Transceptor Wireless (nRF24L01)](nRF24L01)
+* [Sensor de Luminosidade (LDR)](LDR)
+* [Raspberry Pi (Modelo B)](RaspberryPi)
 
 ### Software
 * [MySensors](MySensors)
