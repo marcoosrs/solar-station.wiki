@@ -14,7 +14,7 @@ Os componentes de hardware utilizados neste projeto são:
 * [Arduino Uno R3](Arduino)
 * [Sensor de Temperatura e Umidade (DHT11)](DHT11)
 * [Sensor de Presença (HC-SR501)](HC-SR501)
-* [Transceptor Wireless (nRF24L01)](nRF24L01)
+* [Tranceptor Wireless (nRF24L01)](nRF24L01)
 * [Sensor de Luminosidade (LDR)](LDR)
 * [Raspberry Pi (Modelo B)](RaspberryPi)
 
