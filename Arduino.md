@@ -1,3 +1,13 @@
-O Arduino é uma plataforma de prototipagem eletrônica de hardware livre lançada em 2005, projetada com um microcontrolador Atmel AVR e com linguagem padrão o Wiring. O Arduino Uno, em especial utiliza o ATmega 328 como controlador, o “Uno” significa “Um” em italiano, esse nome foi dado por essa ser considerada a versão 1.0 do projeto. O Arduino foi escolhido por ser de fácil acesso e de fácil utilização. Neste trabalho, utiliza-se de Arduinos não só para os nós sensores, mas também para o gateway. Pode-se dizer que o Arduino é a peça chave para este trabalho. A Figura a seguir apresenta o arduino utlizado.
+#Arduino
+O [Arduino](https://www.arduino.cc/) é uma plataforma de prototipagem eletrônica de hardware livre lançada em 2005, projetada com um microcontrolador Atmel AVR e com linguagem padrão o Wiring. Estes, consistem em pinos analógicos e digitais juntamente com uma porta USB para entrada e saída de dados e podem ser combinados com diversas placas de expansão (_shields_) para aumentar suas funcionalidades. A plataforma aberta permite que os componentes do arduino possam ser comprados em separado para sua montagem, conforme sua especifícação.
+
+Neste trabalho, utiliza-se de Arduinos não só para os nós sensores, mas também para o gateway, podendo dizer que o Arduino é a peça chave para este trabalho.
+
+##Arduino Uno
+O [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno) em especial, utiliza o microcontrolador  [ATmega 328](http://www.atmel.com/Images/doc8161.pdf) e possui 14 pinos de entrada e saída (sendo que 6 deles podem ser utilizados como saídas PWM), 6 pinos de entrada analógica, uma entrada USB, um entrada de alimentação (7-12V), uma conexação ICSP (utilizando o (Arduino ISP)[https://www.arduino.cc/en/Main/ArduinoISP]) para gravação no microcontrolador e um botão de reset. 
+
+O "Uno" significa "Um" em italiano, esse nome foi dado por essa ser considerada a versão 1.0 do projeto. O Arduino foi escolhido por ser de fácil acesso e de fácil utilização. A Figura a seguir apresenta o arduino utlizado.
 
 ![unofrente](https://cloud.githubusercontent.com/assets/7485187/8312771/17340932-19b5-11e5-88c0-0a637bfb987b.jpg)
+
+##Software
