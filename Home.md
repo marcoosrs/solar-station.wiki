@@ -1,5 +1,7 @@
 #Introdução
-Internet das Coisas (IoT) é uma rede de objetos físicos exclusivamente identificáveis, também chamados de “coisas”, incorporada com eletrónicos, softwares, sensores e conectividade que permita alcançar um melhor serviço através da troca de dados entre os dispositivos.
+Internet das Coisas (IoT) é uma rede de objetos físicos exclusivamente identificáveis, também chamados de "coisas", incorporada com eletrónicos, softwares, sensores e conectividade que permita alcançar um melhor serviço através da troca de dados entre os dispositivos. 
+
+Criaremos uma rede e a aplicaremos sobre uma estação solar para o monitoramento remoto de produção de energia. Para criação desta, utilizaremos de microcontroladores como sensores e atuadores, para parte física e algums recursos de software como a plataforma Node.Js para o gerenciamento da informação vinda dos dispositivos.
 
 Um microcontrolador é um conjunto de componentes físicos, contendo memória e periféricos de entrada e saída, que pode ser programado para uma função específica. Os microcontroladores diferem-se dos microprocessadores pois integram elementos adicionais em sua estrutura interna, como memória de leitura e escrita, dispositivos periféricos como conversores analógico/digitais, entre outros.
 
