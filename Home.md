@@ -12,7 +12,7 @@ Node.js é uma plataforma que torna fácil a escrita em C/C++ do lado do servido
 #Objetivo
 O objetivo deste trabalho é desenvolver um sistema para monitorar remotamente a produção de energia de estações solares dispersas geograficamente, relacionando a produção de energia com fatores ambientais como umidade, temperatura, luminosidade e obstruções ocasionais nas placas solares. Para que esses objetivos sejam realizados, as seguintes metas devem ser cumpridas.
 
-#Metas
+##Metas
 1. Criar dispositivo para monitoramento de estação solar que contenha sensores de umidade, temperatura, luminosidade e movimento.
 2. Criar dispositivo que permita a retransmissão de dados coletados por estações solares próximas.
 3. Criar dispositivo que colete dados transmitidos por estações solares próximas e que transmita os dados para um servidor.
@@ -22,10 +22,12 @@ O objetivo deste trabalho é desenvolver um sistema para monitorar remotamente a
 Este trabalho está organizado da seguinte forma, na proxima seção tem-se os métodos utilizados para desenvolver este trabalho, contendo o modelo conceitual, modelo instrucional e outros modelos, além de descrever os hardwares e softwares necessários para implantação deste trabalho. Em seguida tem-se os resultados deste trabalho, seguido pelas conclusões.
 
 ##Métodos
-Nesta seção o método utilizado no desenvolvimento deste trabalho é descrita da seguinte maneira. Em primeiro lugar, um modelo conceitual e um modelo instrucional são apresentados. Em seguida, detalhes da implantação são abordados, apresentando hardwares e softwares necessários. Esta seção apresenta ainda instruções de montagem do hardware e da implantação do sistema. E por fim, o planejamento de IoT com Nimbits é realizado.
+Nesta seção o método utilizado no desenvolvimento deste trabalho é descrita da seguinte maneira. A priori, características do projeto, tais como o modelo conceitual, o modelo instrucional e os dispositivos (Hardware e Software) são apresentados. Em seguida, detalhes da montagem, tanto do hardware, como do software são abordados. A forma de implantar estes ao sistema é discorrido na seção conseguinte, e por fim, o planejamento do IoT com o Nimbits é realizado.
+
+Em seguida, detalhes da implantação são abordados, apresentando hardwares e softwares necessários. Esta seção apresenta ainda instruções de montagem do hardware e da implantação do sistema. E por fim, o planejamento de IoT com Nimbits é realizado.
 
 * [Características do Projeto](Projeto)
-* [Instruções para montagem do hardware](InstruçõesMontagem)
+* [Instruções para montagem](InstruçõesMontagem)
 * [Instruções para implantação do sistema](ImplantaçãoSistema)
 * [Planejamento de IoT com Nimbits](Nimbits)
 
