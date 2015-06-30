@@ -55,4 +55,4 @@ O custo médio total dos produtos resulta em torno de BR$ 408,00 reais, viabiliz
 * [Rlrobotics](http://www.rlrobotics.ind.br/)
 * [WebTronico](http://www.webtronico.com/)
 
-Para compras estrangeiras, como em sites chineses, o custo pode ser mais baixo, contudo o tempo de entrega pode ser alto.
+Para compras estrangeiras, o custo pode ser mais baixo, contudo o tempo de entrega pode ser mais alto.
