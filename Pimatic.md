@@ -73,5 +73,3 @@ No qual, ```id``` é um identificador único do dispositivo, ```name``` é o nom
 
 ##Interface
 O Pimatic prove uma interface visual para a visualização e o gerenciamento dos sensores e atuadores, sendo disponibilizada na porta 80 (ou outra porta configurada no servidor) do computador que executa o serviço.
-
-##Versão Móvel
