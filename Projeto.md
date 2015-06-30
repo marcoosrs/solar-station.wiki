@@ -33,3 +33,7 @@ Como mostrado, três nós sensores coletam dados e os enviam ao repetidor via tr
 Caso os sensores estejam suficientemente próximos ao gateway, o uso do repetidor é dispensável.
 
 ##Custo
+Segue uma tabela com o custo médio doos produtos utilizados neste projeto.
+
+| Item | Quantidade | Preço Médio Unitario |
+| :-: | :-: | :-: |
