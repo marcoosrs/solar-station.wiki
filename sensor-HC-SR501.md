@@ -26,6 +26,6 @@ Podemos resumir as configurações físicas da seguinte maneira:
     + CE (Laranja): Arduino 5
 
 ##Código
-O código do sensor de presença (https://github.com/marcoosrs/solar-station/blob/master/sketchs/sensor_presenca.ino), escrito na linguagem wiring, é utilizado para configurar o arduino como nó sensor, utilizando a biblioteca do mysensors, e fazer a leitura do sensor HC-SR501 (sensor de presença). Demais explanações são dadas logo abaixo.
+O [código do sensor de presença](https://github.com/marcoosrs/solar-station/blob/master/sketchs/sensor_presenca.ino), escrito na linguagem wiring, é utilizado para configurar o arduino como nó sensor, utilizando a biblioteca do mysensors, e fazer a leitura do sensor HC-SR501 (sensor de presença). Demais explanações são dadas logo abaixo.
 
 Na função setup, o nó é inicializado com o ID definido no MySensors e o sensor de movimento é registrado com seu ID. Na função loop (o loop principal do programa),  o valor é lido e atribuido verdadeiro a uma variável booleana, caso haja presença e falso caso contrário. A mensagem é enviada ao gateway e o sensor dorme (com o intuito de preservar energia) até gerar uma interrupção e então os dados são re-enviados. De tal maneira, este nó sensor será disposto na unidade solar com o intuito de detectar possíveis obstruções nos painéis solares e suas leituras serão informadas ao gateway para posterior processamento.
