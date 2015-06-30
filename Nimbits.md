@@ -24,6 +24,7 @@ A partir dessa simples configuração, a nuvem está pronta para receber os dado
 A [Aplicação](https://github.com/marcoosrs/solar-station/tree/master/MyNimbitsClient) desenvolvida está dividida em duas classes: [MyNimbitsClient](https://github.com/marcoosrs/solar-station/blob/master/MyNimbitsClient/src/main/java/nimbitsclient/MyNimbitsClient.java) e [Database](https://github.com/marcoosrs/solar-station/blob/master/MyNimbitsClient/src/main/java/nimbitsclient/Database.java). Em geral, esta aplicação sincroniza os dados do banco de dados do Pimatic com os do Nimbits. A seguir, os principais trechos do código da classe _MyNimbitsClient_ são explicados.
 
 Em primeiro lugar, quatro constantes são definidas:
+
 1. *EMAIL_ADDRESS:* Esta constante refere-se ao endereço de email do usuário Nimbits;
 2. *ACCESS_KEY:* Esta constante, por sua vez, contém a respectiva chave de acesso;
 3. *INSTANCE_URL:* Contém a URL da nuvem Nimbits a ser utilizada. Nesse caso, a URL referente a _Nimbits Public Cloud_;
