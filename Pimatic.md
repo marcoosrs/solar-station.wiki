@@ -32,6 +32,7 @@ cp ./node_modules/pimatic/config_default.json ./config.json
 Após a instalação, o programa pode ser executado utilizando o comando ```sudo node_modules/pimatic/pimatic.js```
 ##Configuração
 
-##Interface
 
+##Interface
+O Pimatic prove uma interface visual para a visualização e o gerenciamento dos sensores e atuadores, sendo disponibilizada na porta 80 (ou outra porta configurada no servidor) do computador que executa o serviço.
 ##Versão Móvel
