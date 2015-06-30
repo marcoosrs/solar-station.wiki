@@ -1,5 +1,6 @@
 Para a configuração do gateway o seguinte plugin deve ser adicionado na seção de plugins:
 
+```
    {
        "plugin": "mysensors",
        "driver": "serialport",
@@ -10,3 +11,4 @@ Para a configuração do gateway o seguinte plugin deve ser adicionado na seçã
          "baudrate": 115200
        }
     }
+```
