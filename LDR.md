@@ -1,4 +1,6 @@
-O [LDR](http://kennarar.vma.is/thor/v2011/vgr402/ldr.pdf) é um resistor cuja resistência varia conforme a intensidade de luz. Desta forma, à medida em que a intensidade da luz aumenta, sua resistência diminui. 
+#Sensor de Luminosidade LDR
+
+O Sensor de Luminosidade [LDR](http://kennarar.vma.is/thor/v2011/vgr402/ldr.pdf) é um resistor cuja resistência varia conforme a intensidade de luz. Desta forma, à medida em que a intensidade da luz aumenta, sua resistência diminui. 
 
 O LDR pode ser utilizado como um sensor de luz de baixo custo e fácil utilização, sendo mostrado na figura a seguir.
 
