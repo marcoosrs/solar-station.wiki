@@ -1,10 +1,8 @@
-# Projeto
-##Modelo Conceitual
-[Modelo Conceitual](Conceitual)
-##Modelo Instrucional
-[Modelo Instrucional](Instrucional)
-##Outros Modelos
-[Outros Modelos](OutrosModelos)
+#Projeto
+
+* [Modelo Conceitual](Conceitual)
+* [Modelo Instrucional](Instrucional)
+* [Outros Modelos](OutrosModelos)
 
 #Dispositivos
 Para a realização deste projeto, diversos componentes são necessários. A seguir, os recursos de hardware, quanto de software são listados e suas funções específicas e justificações dentro deste trabalho são descritas. Por fim, a organização e combinação realizada com esses recursos a fim de obter componentes mais completos podem ser aplicados análogamente à diversos casos.
@@ -35,5 +33,6 @@ Caso os sensores estejam suficientemente próximos ao gateway, o uso do repetido
 ##Custo
 Segue uma tabela com o custo médio doos produtos utilizados neste projeto.
 
-| Item | Quantidade | Preço Médio Unitario |
-| :-: | :-: | :-: |
+| Item | Quantidade | Preço Médio Unitario | Preço Médio Total |
+| :-: | :-: | :-: | :-: |
+| Arduino Uno | 1 | BR$ 35,00 | BR$ 35,00 |
