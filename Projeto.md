@@ -37,7 +37,9 @@ Segue a tabela com o custo médio dos produtos utilizados neste projeto.
 | :-: | :-: | :-: | :-: |
 | Arduino Uno | 1 | BR$ 35,00 | BR$ 35,00 | 
 
-O preço médio médio total dos produtos fica em torno de BR$ xx,xxx, viabilizando a realização do projeto. Os produtos podem ser encontrados em sites brasileiros e uma lista destes é mostrada abaixo.
+O preço médio total dos produtos resulta em torno de BR$ xx,xxx, viabilizando a realização do projeto. Os produtos podem ser encontrados em sites brasileiros e estrangeiros. Alguns destes são mostrados abaixo:
 
 * Site 1
 * Site 2
+
+Para compras estrangeiras, como em sites chineses, o custo pode ser mais baixo, contudo o tempo de entrega pode ser alto.
