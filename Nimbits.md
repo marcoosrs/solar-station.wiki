@@ -25,10 +25,10 @@ A [Aplicação](https://github.com/marcoosrs/solar-station/tree/master/MyNimbits
 
 Em primeiro lugar, quatro constantes são definidas:
 
-1. *EMAIL_ADDRESS:* Esta constante refere-se ao endereço de email do usuário Nimbits;
-2. *ACCESS_KEY:* Esta constante, por sua vez, contém a respectiva chave de acesso;
-3. *INSTANCE_URL:* Contém a URL da nuvem Nimbits a ser utilizada. Nesse caso, a URL referente a _Nimbits Public Cloud_;
-4. *SERVER:* Instância de um servidor o qual relaciona: EMAIL_ADDRESS, ACCESS_KEY e INSTANCE_URL.
+1. **EMAIL_ADDRESS:** Esta constante refere-se ao endereço de email do usuário Nimbits;
+2. **ACCESS_KEY:** Esta constante, por sua vez, contém a respectiva chave de acesso;
+3. **INSTANCE_URL:** Contém a URL da nuvem Nimbits a ser utilizada. Nesse caso, a URL referente a _Nimbits Public Cloud_;
+4. **SERVER:** Instância de um servidor o qual relaciona: EMAIL_ADDRESS, ACCESS_KEY e INSTANCE_URL.
 
 O código para a criação destas constantes é apresentado a seguir.
 
