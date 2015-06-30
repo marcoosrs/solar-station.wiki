@@ -56,4 +56,6 @@ Por fim, os resultados da consulta realizada anteriormente devem ser enviados à
         listValue.add(ValueFactory.createValueModel(data,new Date(time)));
     valueHelper.recordValues(dataPoint, listValue);
 
-## Maven
+## Compilação
+
+O [Apache Maven](https://maven.apache.org/), uma ferramenta para a automação da compilação foi utilizada na aplicação. O qual consiste basicamente em adicionar as dependências necessárias no arquivo [pom.xml](https://github.com/marcoosrs/solar-station/blob/master/MyNimbitsClient/pom.xml).
