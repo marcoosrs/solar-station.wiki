@@ -12,3 +12,5 @@ Esta é utilizada neste projeto, devido ao seu baixo custo e seu bom desempenho,
 
 ##Software
 O [Raspbian](https://www.raspbian.org/) é um sistema operacional gratuito, baseado no Debian (com GNU/Linux) e otimizado para Raspberry, contendo mais de 35.000 pacotes pré-compilados de fácil instalação. Esta é a distribuição oficial da Raspberry.
+
+Este é o sistema operacional utilizado para Raspberry neste projeto e pode baixado pelo [site](https://www.raspberrypi.org/downloads) e facilmente instalado no cartão de memória pelo [Windows](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md), [Mac OS X](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md) e [Linux](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md). 
