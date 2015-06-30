@@ -7,6 +7,6 @@ A Figura apresentada a seguir ilustra o sensor DHT11 e como o mesmo deve ser uti
 ![dht-11](https://cloud.githubusercontent.com/assets/7485187/8312809/40301dbc-19b5-11e5-8291-bbd106a86e01.png)
 
 * **VCC** (1): Pino de alimentação. Pode ser utilizada tanto 3.3V quanto 5V.
-* **Data** (2): Pino de entrada e saída.
+* **Data** (2): Pino de saída de dados.
 * **NC** (3): Pino não utilizado.
 * **GND** (4): Pino Ground.
