@@ -1,3 +1,4 @@
+#Sensor de Temperatura e Umidade DHT11
 O [sensor DHT11](http://akizukidenshi.com/download/ds/aosong/DHT11.pdf) é um sensor de temperatura e umidade que permite fazer leituras de temperatura entre 0º e 50º Celsius com faixa de variação de 2 graus e leituras de umidade entre 20% e 90% de umidade relativa, com 5% de variação. É um sensor de baixo custo e recomendado para aplicações de baixo risco, visto que suas leituras não são extremamente rápidas e precisas. 
 
 Este sensor é útil para que, através dos dados de temperatura e umidade coletados possamos posteriormente, determinar padrões, que de certa forma representa o clima, e a geração de energia das placas solares em estações geometricamente dispersas. 
