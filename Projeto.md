@@ -19,7 +19,6 @@ Os componentes de hardware utilizados neste projeto são:
 ##Software
 * [MySensors](MySensors)
 * [Pimatic](Pimatic)
-* [Nimbits](Nimbits)
 
 ##Organização
 A Figura seguinte apresenta a organização dos componentes utilizados neste trabalho.
