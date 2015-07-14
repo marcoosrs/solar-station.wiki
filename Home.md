@@ -29,10 +29,6 @@ Nesta seção o método utilizado no desenvolvimento deste trabalho é descrita 
 * [Instruções para implantação do sistema](ImplantaçãoSistema)
 * [Planejamento de IoT com Nimbits](Nimbits)
 
-##Resultados
-
-* [Uso como objeto de aprendizagem](RelatoUso)
-
 # Conclusões
 Neste trabalho, desenvolvemos um sistema que utiliza hardwares e softwares livres e/ou de baixo custo para monitorar remotamente a produção de energia de estações solares dispersas geograficamente, relacionando a produção de energia com fatores ambientais e obstruções ocasionais nas placas solares.
 
