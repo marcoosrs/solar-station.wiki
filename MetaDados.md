@@ -17,7 +17,7 @@ Segue abaixo os metadados para descrição e caracterização do objeto de apren
 		<keyword xml:lang="pt-br">Nimbits</keyword>
 		<keyword xml:lang="pt-br">Monitoramento Remoto</keyword>
 		<keyword xml:lang="pt-br">Nuvem</keyword>
-		<coverage xml:lang="pt-br">Século 21</coverage>
+		<coverage xml:lang="pt-br">2015 a 2020</coverage>
 		<structure>networked</structure>
 		<aggregationLevel>3</aggregationLevel>
 	</general>
