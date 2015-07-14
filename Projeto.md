@@ -34,18 +34,18 @@ Segue a tabela com o custo médio dos produtos utilizados neste projeto.
 
 | Produto | Quantidade | Preço Médio Unitario | Preço Médio Total |
 | :-: | :-: | :-: | :-: |
-| Arduino Uno | 5 |  BR$ 38,00 | BR$ 190,00 | 
-| Cabo HDMI | 1 | 11,00 | 11,00 |
-| Cartão SD (4GB) | 1 | 14,00 | 14,00 |
-| Jumpers (Pacote com 40) | 1 | 13,50 | 13,50 |
-| Raspberry Pi Modelo B | 1 | BR$ 94,00 | BR$ 94,00 |
-| Sensor de Luminosidade (LDR) | 1 | BR$ 0,80 | BR$ 0,80 |
-| Sensor de Presença (HC-SR501) | 1 | BR$ 5,50 | BR$ 5,50 |
-| Sensor de Temperatura e Umidade (DHT11) | 1 | BR$ 4,00 | BR$ 4,00 |
-| Teclado USB | 1 | 16,00 | 16,00 |
-| Tranceptor wireless nRF24L01+ | 5 | BR$ 12,00 | BR$ 60,00 |
+| Arduino Uno | 5 |  R$ 38,00 | R$ 190,00 | 
+| Cabo HDMI | 1 | R$ 11,00 | R$ 11,00 |
+| Cartão SD (4GB) | 1 | R$ 14,00 | R$ 14,00 |
+| Jumpers (Pacote com 40) | 1 | R$ 13,50 | R$ 13,50 |
+| Raspberry Pi Modelo B | 1 | R$ 94,00 | R$ 94,00 |
+| Sensor de Luminosidade (LDR) | 1 | R$ 0,80 | R$ 0,80 |
+| Sensor de Presença (HC-SR501) | 1 | R$ 5,50 | R$ 5,50 |
+| Sensor de Temperatura e Umidade (DHT11) | 1 | R$ 4,00 | R$ 4,00 |
+| Teclado USB | 1 | R$ 16,00 | R$ 16,00 |
+| Tranceptor wireless nRF24L01+ | 5 | R$ 12,00 | R$ 60,00 |
 
-O custo médio total dos produtos resulta em torno de BR$ 408,00 reais, viabilizando a realização do projeto. Os produtos podem ser encontrados em sites brasileiros e estrangeiros. Alguns destes são mostrados abaixo:
+O custo médio total dos produtos resulta em torno de R$ 408,00, viabilizando a realização do projeto. Os produtos podem ser encontrados em sites brasileiros e estrangeiros. Alguns destes são mostrados abaixo:
 
 * [AliExpress](www.aliexpress.com)
 * [Balão da Informatica](https://www.balaodainformatica.com.br/)
