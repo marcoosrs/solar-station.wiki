@@ -85,7 +85,7 @@ Segue abaixo os metadados para descrição e caracterização do objeto de apren
 		<format>text/markdown</format>
 		<format>image/png</format>
 		<format>application/zip</format>
-		<size>*</size>
+		<size>41082</size>
 		<location>https://github.com/marcoosrs/solar-station/wiki</location>
 		<requeriment>
 			<type>Operating System</type>
