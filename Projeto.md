@@ -2,7 +2,7 @@
 
 * [Modelo Conceitual](Conceitual)
 * [Modelo Instrucional](Instrucional)
-* [Outros Modelos](OutrosModelos)
+* [Meta-dados](MetaDados)
 
 #Dispositivos
 Para a realização deste projeto, diversos componentes são necessários. A seguir, os recursos de hardware, quanto de software são listados e suas funções específicas e justificações dentro deste trabalho são descritas. Por fim, a organização e combinação realizada com esses recursos a fim de obter componentes mais completos podem ser aplicados análogamente à diversos casos.
