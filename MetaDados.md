@@ -124,7 +124,7 @@ Segue abaixo os metadados para descrição e caracterização do objeto de apren
 		<description>Aberta</description>
 	</rights>
 	
-        <relation></relation>
+    <relation></relation>
 
 	<annotation></annotation>
 	
