@@ -23,7 +23,7 @@ Os componentes de hardware utilizados neste projeto são:
 ##Organização
 A Figura seguinte apresenta a organização dos componentes utilizados neste trabalho.
 
-![organizacao](https://cloud.githubusercontent.com/assets/7485187/8312628/2a41611a-19b4-11e5-804f-e2dc70e4b5ed.png)
+![organizacao](https://cloud.githubusercontent.com/assets/7485187/8683789/1984e390-2a4b-11e5-93ec-a6c77310ce11.png)
 
 Como mostrado, três nós sensores coletam dados e os enviam ao repetidor via transmissão sem fio, e este por sua vez somente repassa a mensagem ao gateway através também de uma comunicação sem fio. Enquanto isso, o gateway envia os dados recebidos do repetidor ao computador central via comunicação serial. Por fim, os dados são salvos em uma nuvem. 
 
