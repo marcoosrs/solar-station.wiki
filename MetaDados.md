@@ -140,7 +140,7 @@ Segue abaixo os metadados para descrição e caracterização do objeto de apren
 			</taxon>
 		</taxonpath>
 		<description xml:lang="pt-br">Projeto com propósito educacional com o intuito de ensinar um usuário a montar e configurar uma rede de sensores e fazer análise destes dados</description>
-		s<keyword xml:lang="pt-br">Arduino/keyword>
+		<keyword xml:lang="pt-br">Arduino/keyword>
 		<keyword xml:lang="pt-br">Pimatic</keyword>
 		<keyword xml:lang="pt-br">Internet das coisas</keyword>
 		<keyword xml:lang="pt-br">MySensors</keyword>
